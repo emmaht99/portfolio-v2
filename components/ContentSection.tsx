@@ -70,7 +70,7 @@ export default function ContentSection({
       }`}
     >
       {sketchbook && variant === "process" ? (
-        <Loop className="pointer-events-none absolute left-[-5rem] top-[88%] hidden h-28 w-16 -translate-y-1/2 text-highlight lg:block" />
+        <Loop className="pointer-events-none absolute left-[-5rem] top-[88%] hidden h-28 w-16 -translate-y-1/2 text-pen lg:block" />
       ) : null}
 
       {kicker ? (

@@ -44,7 +44,7 @@ function Sparkle({
     >
       <path
         d="M12 2 L14 9 L21 11 L14 13 L12 21 L10 13 L3 11 L10 9 Z"
-        fill="#ff1493"
+        fill="#1f3da8"
       />
     </svg>
   );

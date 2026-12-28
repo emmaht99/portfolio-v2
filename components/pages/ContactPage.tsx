@@ -38,8 +38,8 @@ export default function ContactPage({ locale }: ContactPageProps) {
   return (
     <main id="main-content" tabIndex={-1} className="flex flex-col gap-10 pb-24">
       <header className="relative w-full border-b border-neutral/20">
-        <Sparkle className="absolute right-10 top-12 hidden h-8 w-8 rotate-12 text-highlight sm:block" />
-        <Sparkle className="absolute right-24 top-28 hidden h-5 w-5 -rotate-6 text-highlight lg:block" />
+        <Sparkle className="absolute right-10 top-12 hidden h-8 w-8 rotate-12 text-pen sm:block" />
+        <Sparkle className="absolute right-24 top-28 hidden h-5 w-5 -rotate-6 text-pen lg:block" />
 
         <div className="mx-auto flex w-full max-w-5xl flex-col gap-6 px-4 py-16 sm:py-20">
           <Scribble className="-ml-1 -rotate-2 font-handwritten text-xl text-pen">

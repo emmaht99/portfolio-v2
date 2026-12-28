@@ -8,7 +8,7 @@ const iconLinkClasses =
   "group inline-flex min-h-11 items-center gap-2 text-ink transition-colors duration-200 hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
 const footerNavClasses =
-  "inline-flex min-h-11 items-center font-sans text-sm text-ink transition-colors duration-200 hover:text-highlight focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
+  "inline-flex min-h-11 items-center font-sans text-sm text-ink transition-colors duration-200 hover:text-pen focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
 type FooterProps = {
   locale: Locale;
@@ -19,9 +19,9 @@ export default function Footer({ locale }: FooterProps) {
 
   return (
     <footer className="relative border-t border-neutral/20">
-      <Sparkle className="absolute left-10 top-8 hidden h-6 w-6 -rotate-6 text-highlight lg:block" />
-      <Sparkle className="absolute right-16 top-14 hidden h-7 w-7 rotate-12 text-highlight lg:block" />
-      <Sparkle className="absolute bottom-10 left-1/3 hidden h-5 w-5 rotate-3 text-highlight lg:block" />
+      <Sparkle className="absolute left-10 top-8 hidden h-6 w-6 -rotate-6 text-pen lg:block" />
+      <Sparkle className="absolute right-16 top-14 hidden h-7 w-7 rotate-12 text-pen lg:block" />
+      <Sparkle className="absolute bottom-10 left-1/3 hidden h-5 w-5 rotate-3 text-pen lg:block" />
 
       <div className="mx-auto flex w-full max-w-5xl flex-col gap-10 px-4 py-12 md:py-16">
         <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
@@ -92,7 +92,7 @@ export default function Footer({ locale }: FooterProps) {
           </p>
           <a
             href="#"
-            className="inline-flex min-h-11 items-center text-meta text-neutral transition-colors duration-200 hover:text-highlight focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            className="inline-flex min-h-11 items-center text-meta text-neutral transition-colors duration-200 hover:text-pen focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
             {dict.footer.backToTop}
             <span aria-hidden="true"> ↑</span>
