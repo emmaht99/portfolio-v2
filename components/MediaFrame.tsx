@@ -65,12 +65,12 @@ export default function MediaFrame({ image }: MediaFrameProps) {
               >
                 {Icon ? (
                   <Icon
-                    className={`shrink-0 -rotate-6 text-highlight ${iconSizeClasses[note.size ?? "base"]}`}
+                    className={`shrink-0 -rotate-6 text-pen ${iconSizeClasses[note.size ?? "base"]}`}
                   />
                 ) : null}
                 {note.text ? (
                   <Scribble
-                    className={`text-halo font-handwritten leading-tight text-highlight ${sizeClasses[note.size ?? "base"]}`}
+                    className={`text-halo font-handwritten leading-tight text-pen ${sizeClasses[note.size ?? "base"]}`}
                   >
                     {note.text}
                   </Scribble>
@@ -84,7 +84,7 @@ export default function MediaFrame({ image }: MediaFrameProps) {
             .map((note, index) => (
               <Arrow
                 key={`${note.text ?? note.className}-arrow-${index}`}
-                className={`pointer-events-none absolute text-highlight ${note.arrowClassName}`}
+                className={`pointer-events-none absolute text-pen ${note.arrowClassName}`}
               />
             ))}
         </div>

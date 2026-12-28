@@ -7,6 +7,7 @@
   --accent: #3e6fa6; /* sky blue */
   --highlight: #c11374; /* deep pink — WCAG AA text contrast (5.3:1) against canvas at any size */
   --neutral: #6b6459; /* warm gray */
+  --pen: #1f3da8; /* ballpoint blue, for handwritten notes */
 
   /* Sticky header height, used to keep keyboard-focused/skip-linked content
      from landing underneath the header (WCAG 2.4.11) */
@@ -50,6 +51,7 @@
   --color-accent: var(--accent);
   --color-highlight: var(--highlight);
   --color-neutral: var(--neutral);
+  --color-pen: var(--pen);
 
   /* Fonts */
   --font-display: var(--font-libre-baskerville);

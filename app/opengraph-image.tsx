@@ -175,7 +175,7 @@ export default async function Image() {
               display: "flex",
               fontFamily: "My Handwriting",
               fontSize: 28,
-              color: "#ff1493",
+              color: "#1f3da8",
               marginTop: 26,
               transform: "rotate(-2deg)",
             }}

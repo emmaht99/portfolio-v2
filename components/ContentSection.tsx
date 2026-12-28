@@ -117,7 +117,7 @@ export default function ContentSection({
                       {renderWithHighlights(chunk)}
                     </p>
                     {pairedImage.sideNote ? (
-                      <Scribble className="text-halo w-fit -rotate-1 font-handwritten text-lg leading-snug text-highlight">
+                      <Scribble className="text-halo w-fit -rotate-1 font-handwritten text-lg leading-snug text-pen">
                         {pairedImage.sideNote}
                       </Scribble>
                     ) : null}

@@ -27,7 +27,7 @@ export default function HomePage({ locale }: HomePageProps) {
       <header className="w-full">
         <div className="mx-auto grid w-full max-w-5xl grid-cols-1 items-center gap-10 px-4 py-8 md:grid-cols-2 md:gap-16 md:py-10">
           <div className="flex flex-col gap-4">
-            <Scribble className="-ml-2 -rotate-3 font-handwritten text-xl text-highlight md:-ml-6">
+            <Scribble className="-ml-2 -rotate-3 font-handwritten text-xl text-pen md:-ml-6">
               {dict.home.scribbleIntro}
             </Scribble>
 
@@ -72,7 +72,7 @@ export default function HomePage({ locale }: HomePageProps) {
               <Sparkle className="absolute -right-6 -top-3 h-5 w-5 rotate-12 text-highlight" />
             </div>
 
-            <Scribble className="font-handwritten -rotate-2 self-end text-2xl text-highlight">
+            <Scribble className="font-handwritten -rotate-2 self-end text-2xl text-pen">
               {dict.home.scrollHint}
             </Scribble>
           </div>

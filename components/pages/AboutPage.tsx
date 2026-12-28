@@ -44,7 +44,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
         <Sparkle className="absolute -right-10 top-40 hidden h-9 w-9 -rotate-6 text-highlight lg:block" />
         <Sparkle className="absolute -right-6 top-96 hidden h-6 w-6 rotate-12 text-highlight lg:block" />
 
-        <Scribble className="text-halo mb-8 -ml-1 -rotate-2 self-start font-handwritten text-2xl text-highlight">
+        <Scribble className="text-halo mb-8 -ml-1 -rotate-2 self-start font-handwritten text-2xl text-pen">
           {content.stickerHint}
         </Scribble>
 
@@ -100,7 +100,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 src="/about/iced-latte.mp4"
                 className="h-auto w-full max-w-[200px]"
               />
-              <Scribble className="text-halo absolute -bottom-3 left-1/2 -translate-x-1/2 -rotate-2 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-3 left-1/2 -translate-x-1/2 -rotate-2 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.icedLatte}
               </Scribble>
             </div>
@@ -117,7 +117,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 priority
                 className="h-auto w-full max-w-md"
               />
-              <Scribble className="text-halo absolute -bottom-3 left-2 -rotate-3 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-3 left-2 -rotate-3 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.painting}
               </Scribble>
             </div>
@@ -157,7 +157,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[220px]"
               />
-              <Scribble className="text-halo absolute -top-3 -right-2 rotate-6 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -top-3 -right-2 rotate-6 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.bunad}
               </Scribble>
             </div>
@@ -185,7 +185,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[220px]"
               />
-              <Scribble className="text-halo absolute -bottom-4 right-1 rotate-3 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-4 right-1 rotate-3 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.latteArt}
               </Scribble>
             </div>
@@ -210,7 +210,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 src="/about/playing-music.mp4"
                 className="h-auto w-full max-w-[200px]"
               />
-              <Scribble className="text-halo absolute -bottom-3 left-0 -rotate-3 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-3 left-0 -rotate-3 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.music}
               </Scribble>
             </div>
@@ -226,7 +226,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[220px]"
               />
-              <Scribble className="text-halo absolute -top-3 left-2 rotate-3 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -top-3 left-2 rotate-3 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.singing}
               </Scribble>
             </div>
@@ -254,7 +254,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[200px]"
               />
-              <Scribble className="text-halo absolute -bottom-3 right-2 -rotate-2 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-3 right-2 -rotate-2 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.craft}
               </Scribble>
             </div>
@@ -269,7 +269,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[180px]"
               />
-              <Scribble className="text-halo absolute -bottom-3 left-1/2 -translate-x-1/2 -rotate-3 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-3 left-1/2 -translate-x-1/2 -rotate-3 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.knitting}
               </Scribble>
             </div>
@@ -285,7 +285,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[200px]"
               />
-              <Scribble className="text-halo absolute -top-4 right-2 -rotate-6 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -top-4 right-2 -rotate-6 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.book}
               </Scribble>
             </div>
@@ -314,7 +314,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[220px]"
               />
-              <Scribble className="text-halo absolute -bottom-3 left-2 rotate-2 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-3 left-2 rotate-2 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.snowboarding}
               </Scribble>
             </div>
