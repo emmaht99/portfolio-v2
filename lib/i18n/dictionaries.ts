@@ -156,7 +156,7 @@ const en: Dictionary = {
     intro:
       "Whether you have a project in mind, a question about my work, or just want to say hi, I'd love to hear from you.",
     channels: { email: "Email", linkedin: "LinkedIn", github: "GitHub" },
-    joke: "As a former barista, I will never say no to a cup of coffee *wink wink*",
+    joke: "As a former barista, I will never say no to a cup of coffee (wink wink)",
   },
 };
 
@@ -242,7 +242,7 @@ const no: Dictionary = {
     intro:
       "Enten du har et prosjekt i tankene, et spørsmål om arbeidet mitt, eller bare vil si hei, hører jeg gjerne fra deg.",
     channels: { email: "E-post", linkedin: "LinkedIn", github: "GitHub" },
-    joke: "Som tidligere barista sier jeg aldri nei til en kopp kaffe *blunk blunk*",
+    joke: "Som tidligere barista sier jeg aldri nei til en kopp kaffe (blunk blunk)",
   },
 };
 

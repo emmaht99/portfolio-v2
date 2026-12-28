@@ -54,7 +54,7 @@
   /* Fonts */
   --font-display: var(--font-libre-baskerville);
   --font-sans: var(--font-dm-sans);
-  --font-handwritten: var(--font-my-handwriting), var(--font-caveat), cursive;
+  --font-handwritten: var(--font-my-handwriting);
 
   /* Typography scale */
   --text-display: var(--text-display-size);

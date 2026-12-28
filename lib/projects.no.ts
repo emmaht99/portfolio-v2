@@ -385,7 +385,7 @@ export const projectTranslations: Record<string, ProjectTranslation> = {
         caption:
           "Kartla lignende årsoppsummeringsformater og idémyldret rundt hva en biblioteksversjon kunne vise",
         annotations: [
-          "idémyldringen",
+          "idemyldringen",
           "kjent merkevarebygging",
           "statistikk-inspo",
           "laget mange lavoppløste prototyper før jeg fant ut hva som funket",
