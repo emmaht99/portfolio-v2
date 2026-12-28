@@ -78,7 +78,7 @@ export default async function Image() {
         join(process.cwd(), "app/assets/fonts/DMSans-Static-Regular.ttf"),
       ),
       readFile(
-        join(process.cwd(), "app/assets/fonts/Caveat-Static-SemiBold.ttf"),
+        join(process.cwd(), "app/assets/fonts/MyHandwriting-Regular.ttf"),
       ),
       readFile(join(process.cwd(), "public/home/emma-louisiana.png")),
     ]);
@@ -173,7 +173,7 @@ export default async function Image() {
           <div
             style={{
               display: "flex",
-              fontFamily: "Caveat",
+              fontFamily: "My Handwriting",
               fontSize: 28,
               color: "#ff1493",
               marginTop: 26,
@@ -207,10 +207,10 @@ export default async function Image() {
           weight: 400,
         },
         {
-          name: "Caveat",
+          name: "My Handwriting",
           data: handwrittenFontData,
           style: "normal",
-          weight: 600,
+          weight: 400,
         },
       ],
     },

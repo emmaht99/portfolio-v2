@@ -54,7 +54,7 @@
   /* Fonts */
   --font-display: var(--font-libre-baskerville);
   --font-sans: var(--font-dm-sans);
-  --font-handwritten: var(--font-caveat);
+  --font-handwritten: var(--font-my-handwriting), var(--font-caveat), cursive;
 
   /* Typography scale */
   --text-display: var(--text-display-size);
@@ -79,6 +79,12 @@ body {
   background: var(--color-canvas);
   color: var(--color-ink);
   font-family: var(--font-sans);
+}
+
+/* The handwriting font has a thin pen line; thicken it slightly so small notes
+   stay readable, especially on top of images. */
+.font-handwritten {
+  -webkit-text-stroke: 0.025em currentColor;
 }
 
 .text-halo {
