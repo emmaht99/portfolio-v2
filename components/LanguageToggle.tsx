@@ -38,7 +38,7 @@ export default function LanguageToggle({ locale, className }: LanguageToggleProp
               <Link
                 href={localizePath(pathname, candidate)}
                 aria-label={dict.languageToggle.switchToLabel[candidate]}
-                className="inline-flex min-h-11 items-center px-1 py-1 transition-colors duration-200 hover:text-highlight focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                className="inline-flex min-h-11 items-center px-1 py-1 transition-colors duration-200 hover:text-pen focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 {labels[candidate]}
               </Link>

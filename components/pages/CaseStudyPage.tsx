@@ -154,7 +154,7 @@ export default function CaseStudyPage({ slug, locale }: CaseStudyPageProps) {
 
       {project.sketchbook ? (
         <div className="mx-auto w-full max-w-5xl px-4">
-          <Scribble className="text-halo w-fit -rotate-1 font-handwritten text-2xl text-highlight">
+          <Scribble className="text-halo w-fit -rotate-1 font-handwritten text-2xl text-pen">
             {dict.caseStudy.sketchbookNote}
           </Scribble>
         </div>

@@ -26,7 +26,7 @@ export default function ProcessTimeline({ stages }: ProcessTimelineProps) {
             className={`relative flex flex-col gap-3 ${stage.note ? "pt-16" : ""}`}
           >
             {stage.note ? (
-              <Scribble className="text-halo pointer-events-none absolute -top-2 left-0 max-w-[20rem] -rotate-1 font-handwritten text-base leading-snug text-highlight">
+              <Scribble className="text-halo pointer-events-none absolute -top-2 left-0 max-w-[20rem] -rotate-1 font-handwritten text-base leading-snug text-pen">
                 {stage.note}
               </Scribble>
             ) : null}

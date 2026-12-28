@@ -25,9 +25,9 @@ export default function AboutPage({ locale }: AboutPageProps) {
   return (
     <main id="main-content" tabIndex={-1} className="flex flex-col gap-16 pb-16">
       <header className="relative w-full border-b border-neutral/20">
-        <Sparkle className="absolute right-12 top-16 hidden h-8 w-8 rotate-12 text-highlight sm:block" />
-        <Sparkle className="absolute right-32 top-32 hidden h-5 w-5 -rotate-6 text-highlight lg:block" />
-        <Sparkle className="absolute right-4 top-48 hidden h-6 w-6 rotate-3 text-highlight lg:block" />
+        <Sparkle className="absolute right-12 top-16 hidden h-8 w-8 rotate-12 text-pen sm:block" />
+        <Sparkle className="absolute right-32 top-32 hidden h-5 w-5 -rotate-6 text-pen lg:block" />
+        <Sparkle className="absolute right-4 top-48 hidden h-6 w-6 rotate-3 text-pen lg:block" />
 
         <div className="mx-auto flex w-full max-w-5xl flex-col gap-6 px-4 py-24 sm:py-32">
           <h1 className="max-w-3xl font-display text-display text-ink">
@@ -39,56 +39,56 @@ export default function AboutPage({ locale }: AboutPageProps) {
       </header>
 
       <section className="relative mx-auto w-full max-w-5xl px-4">
-        <Sparkle className="absolute -left-10 top-16 hidden h-8 w-8 rotate-6 text-highlight lg:block" />
-        <Sparkle className="absolute -left-6 top-72 hidden h-5 w-5 -rotate-12 text-highlight lg:block" />
-        <Sparkle className="absolute -right-10 top-40 hidden h-9 w-9 -rotate-6 text-highlight lg:block" />
-        <Sparkle className="absolute -right-6 top-96 hidden h-6 w-6 rotate-12 text-highlight lg:block" />
+        <Sparkle className="absolute -left-10 top-16 hidden h-8 w-8 rotate-6 text-pen lg:block" />
+        <Sparkle className="absolute -left-6 top-72 hidden h-5 w-5 -rotate-12 text-pen lg:block" />
+        <Sparkle className="absolute -right-10 top-40 hidden h-9 w-9 -rotate-6 text-pen lg:block" />
+        <Sparkle className="absolute -right-6 top-96 hidden h-6 w-6 rotate-12 text-pen lg:block" />
 
-        <Scribble className="text-halo mb-8 -ml-1 -rotate-2 self-start font-handwritten text-2xl text-highlight">
+        <Scribble className="text-halo mb-8 -ml-1 -rotate-2 self-start font-handwritten text-2xl text-pen">
           {content.stickerHint}
         </Scribble>
 
         <div className="relative mx-auto mb-12 h-44 w-full max-w-xl">
-          <HandCircle className="absolute inset-0 h-full w-full text-highlight" />
+          <HandCircle className="absolute inset-0 h-full w-full text-pen" />
 
           <Sticker className="absolute left-[4%] top-[32%]">
-            <Sparkle className="h-8 w-8 text-highlight" />
+            <Sparkle className="h-8 w-8 text-pen" />
           </Sticker>
 
           <Sticker className="absolute left-[15%] top-[68%]">
-            <Sparkle className="h-4 w-4 text-highlight" />
+            <Sparkle className="h-4 w-4 text-pen" />
           </Sticker>
 
           <Sticker className="absolute left-[23%] top-[10%]">
-            <Smiley className="h-8 w-8 text-highlight" />
+            <Smiley className="h-8 w-8 text-pen" />
           </Sticker>
 
           <Sticker className="absolute left-[29%] top-[66%]">
-            <Fish className="h-7 w-7 text-highlight" />
+            <Fish className="h-7 w-7 text-pen" />
           </Sticker>
 
           <Sticker className="absolute left-[45%] top-[6%]">
-            <Heart className="h-7 w-7 text-highlight" />
+            <Heart className="h-7 w-7 text-pen" />
           </Sticker>
 
           <Sticker className="absolute left-[49%] top-[64%]">
-            <Flower className="h-7 w-7 text-highlight" />
+            <Flower className="h-7 w-7 text-pen" />
           </Sticker>
 
           <Sticker className="absolute left-[65%] top-[12%]">
-            <MusicNote className="h-8 w-8 text-highlight" />
+            <MusicNote className="h-8 w-8 text-pen" />
           </Sticker>
 
           <Sticker className="absolute left-[70%] top-[60%]">
-            <Sparkle className="h-6 w-6 text-highlight" />
+            <Sparkle className="h-6 w-6 text-pen" />
           </Sticker>
 
           <Sticker className="absolute left-[84%] top-[28%]">
-            <CoffeeCup className="h-8 w-8 text-highlight" />
+            <CoffeeCup className="h-8 w-8 text-pen" />
           </Sticker>
 
           <Sticker className="absolute left-[90%] top-[55%]">
-            <Sparkle className="h-4 w-4 text-highlight" />
+            <Sparkle className="h-4 w-4 text-pen" />
           </Sticker>
         </div>
 
@@ -100,7 +100,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 src="/about/iced-latte.mp4"
                 className="h-auto w-full max-w-[200px]"
               />
-              <Scribble className="text-halo absolute -bottom-3 left-1/2 -translate-x-1/2 -rotate-2 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-3 left-1/2 -translate-x-1/2 -rotate-2 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.icedLatte}
               </Scribble>
             </div>
@@ -117,7 +117,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 priority
                 className="h-auto w-full max-w-md"
               />
-              <Scribble className="text-halo absolute -bottom-3 left-2 -rotate-3 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-3 left-2 -rotate-3 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.painting}
               </Scribble>
             </div>
@@ -157,7 +157,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[220px]"
               />
-              <Scribble className="text-halo absolute -top-3 -right-2 rotate-6 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -top-3 -right-2 rotate-6 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.bunad}
               </Scribble>
             </div>
@@ -185,7 +185,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[220px]"
               />
-              <Scribble className="text-halo absolute -bottom-4 right-1 rotate-3 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-4 right-1 rotate-3 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.latteArt}
               </Scribble>
             </div>
@@ -210,7 +210,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 src="/about/playing-music.mp4"
                 className="h-auto w-full max-w-[200px]"
               />
-              <Scribble className="text-halo absolute -bottom-3 left-0 -rotate-3 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-3 left-0 -rotate-3 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.music}
               </Scribble>
             </div>
@@ -226,7 +226,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[220px]"
               />
-              <Scribble className="text-halo absolute -top-3 left-2 rotate-3 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -top-3 left-2 rotate-3 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.singing}
               </Scribble>
             </div>
@@ -254,7 +254,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[200px]"
               />
-              <Scribble className="text-halo absolute -bottom-3 right-2 -rotate-2 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-3 right-2 -rotate-2 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.craft}
               </Scribble>
             </div>
@@ -269,7 +269,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[180px]"
               />
-              <Scribble className="text-halo absolute -bottom-3 left-1/2 -translate-x-1/2 -rotate-3 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-3 left-1/2 -translate-x-1/2 -rotate-3 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.knitting}
               </Scribble>
             </div>
@@ -285,7 +285,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[200px]"
               />
-              <Scribble className="text-halo absolute -top-4 right-2 -rotate-6 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -top-4 right-2 -rotate-6 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.book}
               </Scribble>
             </div>
@@ -314,7 +314,7 @@ export default function AboutPage({ locale }: AboutPageProps) {
                 height={4032}
                 className="h-auto w-full max-w-[220px]"
               />
-              <Scribble className="text-halo absolute -bottom-3 left-2 rotate-2 whitespace-nowrap font-handwritten text-2xl text-highlight">
+              <Scribble className="text-halo absolute -bottom-3 left-2 rotate-2 whitespace-nowrap font-handwritten text-2xl text-pen">
                 {content.captions.snowboarding}
               </Scribble>
             </div>

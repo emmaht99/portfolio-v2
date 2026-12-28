@@ -29,19 +29,19 @@ export default function CaseStudyHero({ project, locale }: CaseStudyHeroProps) {
         <div className="relative mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-8 px-4 py-16 md:grid-cols-[0.7fr_1.9fr] md:gap-8 md:py-24">
           {sketchbook ? (
             <>
-              <Book className="pointer-events-none absolute -left-2 top-4 hidden h-10 w-10 -rotate-6 text-highlight sm:block" />
-              <Sparkle className="pointer-events-none absolute left-9 -top-1 hidden h-4 w-4 rotate-12 text-highlight sm:block" />
-              <Sparkle className="pointer-events-none absolute left-1 top-16 hidden h-3 w-3 -rotate-6 text-highlight sm:block" />
-              <Sparkle className="pointer-events-none absolute -left-5 top-10 hidden h-5 w-5 rotate-3 text-highlight sm:block" />
+              <Book className="pointer-events-none absolute -left-2 top-4 hidden h-10 w-10 -rotate-6 text-pen sm:block" />
+              <Sparkle className="pointer-events-none absolute left-9 -top-1 hidden h-4 w-4 rotate-12 text-pen sm:block" />
+              <Sparkle className="pointer-events-none absolute left-1 top-16 hidden h-3 w-3 -rotate-6 text-pen sm:block" />
+              <Sparkle className="pointer-events-none absolute -left-5 top-10 hidden h-5 w-5 rotate-3 text-pen sm:block" />
 
-              <Lines className="pointer-events-none absolute -right-1 top-6 hidden h-8 w-14 -rotate-3 text-highlight sm:block" />
+              <Lines className="pointer-events-none absolute -right-1 top-6 hidden h-8 w-14 -rotate-3 text-pen sm:block" />
             </>
           ) : null}
 
           <div className="flex flex-col gap-6">
             <div className="flex flex-col gap-1">
               {titleNote ? (
-                <Scribble className="text-halo w-fit -rotate-2 font-handwritten text-lg leading-tight text-highlight">
+                <Scribble className="text-halo w-fit -rotate-2 font-handwritten text-lg leading-tight text-pen">
                   {titleNote}
                 </Scribble>
               ) : null}
@@ -59,7 +59,7 @@ export default function CaseStudyHero({ project, locale }: CaseStudyHeroProps) {
                   {dict.caseStudy.viewLivePrototype}
                 </Button>
                 {sketchbook ? (
-                  <Scribble className="text-halo absolute -bottom-6 left-1/2 -translate-x-1/2 rotate-2 whitespace-nowrap font-handwritten text-xl text-highlight">
+                  <Scribble className="text-halo absolute -bottom-6 left-1/2 -translate-x-1/2 rotate-2 whitespace-nowrap font-handwritten text-xl text-pen">
                     {dict.caseStudy.tryItOut}
                   </Scribble>
                 ) : null}
@@ -71,7 +71,7 @@ export default function CaseStudyHero({ project, locale }: CaseStudyHeroProps) {
             className={`relative mx-auto w-full max-w-none ${sketchbook ? "pt-12" : ""}`}
           >
             {sketchbook ? (
-              <Scribble className="text-halo absolute -top-4 right-2 max-w-[11rem] -rotate-2 text-right font-handwritten text-xl leading-tight text-highlight">
+              <Scribble className="text-halo absolute -top-4 right-2 max-w-[11rem] -rotate-2 text-right font-handwritten text-xl leading-tight text-pen">
                 {dict.caseStudy.peekCaption}
               </Scribble>
             ) : null}
@@ -91,7 +91,7 @@ export default function CaseStudyHero({ project, locale }: CaseStudyHeroProps) {
               {heroImage.annotations?.map((note) => (
                 <Scribble
                   key={note.text}
-                  className={`text-halo pointer-events-none absolute font-handwritten text-lg leading-tight text-highlight ${note.className}`}
+                  className={`text-halo pointer-events-none absolute font-handwritten text-lg leading-tight text-pen ${note.className}`}
                 >
                   {note.text}
                 </Scribble>
@@ -100,8 +100,8 @@ export default function CaseStudyHero({ project, locale }: CaseStudyHeroProps) {
 
             {sketchbook ? (
               <>
-                <Sparkle className="pointer-events-none absolute -left-4 bottom-6 h-8 w-8 rotate-6 text-highlight" />
-                <Sparkle className="pointer-events-none absolute -left-1 bottom-16 h-5 w-5 -rotate-12 text-highlight" />
+                <Sparkle className="pointer-events-none absolute -left-4 bottom-6 h-8 w-8 rotate-6 text-pen" />
+                <Sparkle className="pointer-events-none absolute -left-1 bottom-16 h-5 w-5 -rotate-12 text-pen" />
               </>
             ) : null}
           </div>

@@ -19,7 +19,7 @@ export default function InterviewPanel({ groups, note }: InterviewPanelProps) {
   return (
     <div className={`relative ${note ? "pt-20 sm:pt-16" : ""}`}>
       {note ? (
-        <Scribble className="text-halo pointer-events-none absolute top-0 right-0 max-w-[15rem] -rotate-1 text-right font-handwritten text-base leading-snug text-highlight sm:max-w-[13rem]">
+        <Scribble className="text-halo pointer-events-none absolute top-0 right-0 max-w-[15rem] -rotate-1 text-right font-handwritten text-base leading-snug text-pen sm:max-w-[13rem]">
           {note}
         </Scribble>
       ) : null}
